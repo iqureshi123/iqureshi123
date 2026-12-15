@@ -12,7 +12,7 @@ from collections import defaultdict
 
 ROOT = Path(__file__).resolve().parents[1]
 QUERY = '''{ user(login:"iqureshi123") {
-  login repositories(privacy:PUBLIC) { totalCount }
+  login repositories(privacy:PUBLIC, ownerAffiliations:OWNER) { totalCount }
   contributionsCollection {
     contributionCalendar { totalContributions weeks {
       contributionDays { date contributionCount }

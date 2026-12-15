@@ -14,25 +14,16 @@
 
 </div>
 
-## 🛠️ Tech Stack
+## 🛠️ Things I've built
+
+- **[tinyinfer](https://github.com/iqureshi123/tinyinfer)**: LLM inference engine from scratch in Python and C++/Metal. Within 1.14× of llama.cpp on matched fp32 CPU runs
+- **[Car AI](https://github.com/iqureshi123/car-ai)**: local LLM on a Raspberry Pi 5 that answers questions about your car over OBD-II, tested on a 2013 Ford Fusion
+- **[chip8](https://github.com/iqureshi123/chip8)**: CHIP-8 emulator in C++, [playable in your browser](https://iqureshi123.github.io/chip8/)
+- **[LandMarked](https://github.com/iqureshi123/landmarked-summerhacks)**: claim real places by photographing them. Winner, TECHNATION Data Intelligence track, SummerHacks 2026
 
 <div align="center">
 
-<p><strong>Languages</strong></p>
-<p><img src="./full-languages.svg" alt="Python, TypeScript, JavaScript, Java, C++, C, Swift, HTML, CSS" /></p>
-
-<p><strong>Frameworks</strong></p>
-<p><img src="./full-frameworks.svg" alt="FastAPI, Node.js, React, GraphQL" /></p>
-
-<p><strong>Platforms &amp; Cloud</strong></p>
-<p><img src="./full-platforms.svg" alt="AWS, Supabase, Docker, Linux, SQLite, Raspberry Pi, MySQL, Google Cloud, Azure" /></p>
-
-<p><strong>Tools</strong></p>
-<p><img src="./full-tools.svg" alt="Git, GitHub, VS Code" /></p>
-<p><img src="./sql.svg" height="28" alt="SQL" /> <img src="./matlab.svg" height="28" alt="MATLAB" /> <img src="./autocad.svg" height="28" alt="AutoCAD" /> <img src="./swiftui.svg" height="28" alt="SwiftUI" /> <img src="./modal.svg" height="28" alt="Modal" /> <img src="./solidworks.svg" height="28" alt="SolidWorks" /> <img src="./metal.svg" height="28" alt="Metal" /></p>
-
-<p><strong>AI &amp; Agentic Tooling</strong></p>
-<p><img src="./claude.svg" height="28" alt="Claude Code" /> <img src="./cursor.svg" height="28" alt="Cursor" /> <img src="./codex.svg" height="28" alt="OpenAI Codex" /> <img src="./openclaw.svg" height="28" alt="OpenClaw" /> <img src="./hermes.svg" height="28" alt="Hermes Agent, previously used" /></p>
+<p><img src="./stack.svg" alt="Python, C++, C, TypeScript, Swift, React, Docker, Raspberry Pi" /></p>
 
 </div>
 
